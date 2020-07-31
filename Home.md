@@ -1,0 +1,1 @@
+Willkommen auf den Pocketmine-Tutorials von CodingSchule solltest du weiter fragen haben dann sind wir auch auf [Discord](https://discord.gg/7GrcYDH) zu erreichen. 
