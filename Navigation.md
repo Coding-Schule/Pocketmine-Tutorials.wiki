@@ -2,8 +2,14 @@
 
 Hier findest du eine Liste von den derzeitigen Tutorials:
 
-* [Configs](https://github.com/Coding-Schule/Pocketmine-Tutorials/tree/master/Configs)
+* [Config](https://github.com/Coding-Schule/Pocketmine-Tutorials/tree/master/Configs)
+  - [Configs](https://github.com/Coding-Schule/Pocketmine-Tutorials/blob/master/Configs/Config.md)
+  - [Nested Configs]()
 
 * [FormAPI](https://github.com/Coding-Schule/Pocketmine-Tutorials/tree/master/FormAPI)
-  * [SimpleForm](https://github.com/Coding-Schule/Pocketmine-Tutorials/blob/master/FormAPI/SimpleForm.md)
-  * [CustomForm](https://github.com/Coding-Schule/Pocketmine-Tutorials/blob/master/FormAPI/CustomForm.md)
+  - [SimpleForm](https://github.com/Coding-Schule/Pocketmine-Tutorials/blob/master/FormAPI/SimpleForm.md)
+  - [CustomForm](https://github.com/Coding-Schule/Pocketmine-Tutorials/blob/master/FormAPI/CustomForm.md)
+
+* [Eigene API](https://github.com/Coding-Schule/Pocketmine-Tutorials/tree/master/Eigene%20API's)
+  - [Interne API](https://github.com/Coding-Schule/Pocketmine-Tutorials/blob/master/Eigene%20API's/Interne%20API.md)
+  - [Externe API](https://github.com/Coding-Schule/Pocketmine-Tutorials/blob/master/Eigene%20API's/Externe%20API.md)
