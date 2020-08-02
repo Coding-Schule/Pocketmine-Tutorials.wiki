@@ -13,3 +13,6 @@ Hier findest du eine Liste von den derzeitigen Tutorials:
 * [Eigene API](https://github.com/Coding-Schule/Pocketmine-Tutorials/tree/master/Eigene%20API's)
   - [Interne API](https://github.com/Coding-Schule/Pocketmine-Tutorials/blob/master/Eigene%20API's/Interne%20API.md)
   - [Externe API](https://github.com/Coding-Schule/Pocketmine-Tutorials/blob/master/Eigene%20API's/Externe%20API.md)
+
+* [Sonsitges](https://github.com/Coding-Schule/Pocketmine-Tutorials/tree/master/Sonstiges)
+  - [Construct](https://github.com/Coding-Schule/Pocketmine-Tutorials/tree/master/Sonstiges/construct)
