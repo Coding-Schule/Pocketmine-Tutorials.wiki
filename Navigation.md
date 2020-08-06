@@ -18,3 +18,4 @@ Hier findest du eine Liste von den derzeitigen Tutorials:
   - [Construct](https://github.com/Coding-Schule/Pocketmine-Tutorials/tree/master/Sonstiges/Construct)
   - [CustomCraftingRecipe](https://github.com/Coding-Schule/Pocketmine-Tutorials/tree/master/Sonstiges/CustomCraftingRecipe)
   - [Task](https://github.com/Coding-Schule/Pocketmine-Tutorials/tree/master/Sonstiges/Task)
+  - [CustomPrefix](https://github.com/Coding-Schule/Pocketmine-Tutorials/tree/master/Sonstiges/CustomPrefix)
