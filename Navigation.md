@@ -15,7 +15,7 @@ Hier findest du eine Liste von den derzeitigen Tutorials:
   - [Externe API](https://github.com/Coding-Schule/Pocketmine-Tutorials/blob/master/Eigene%20API's/Externe%20API.md)
   - [Bessere Codes](https://github.com/Coding-Schule/Pocketmine-Tutorials/tree/master/Eigene%20API's/Bessere%20Codes)
 
-* [Sonsitges](https://github.com/Coding-Schule/Pocketmine-Tutorials/tree/master/Sonstiges)
+* [Sonstiges](https://github.com/Coding-Schule/Pocketmine-Tutorials/tree/master/Sonstiges)
   - [Construct](https://github.com/Coding-Schule/Pocketmine-Tutorials/tree/master/Sonstiges/Construct)
   - [CustomCraftingRecipe](https://github.com/Coding-Schule/Pocketmine-Tutorials/tree/master/Sonstiges/CustomCraftingRecipe)
   - [Task](https://github.com/Coding-Schule/Pocketmine-Tutorials/tree/master/Sonstiges/Task)
